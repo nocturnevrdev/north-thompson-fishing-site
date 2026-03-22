@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Thompson River Fishing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>North Thompson River Fishing</h1>
+        <p>Your guide to fishing in British Columbia's pristine waters</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About the River</a></li>
+            <li><a href="#fish">Fish Species</a></li>
+            <li><a href="#tips">Fishing Tips</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="home">
+            <h2>Welcome</h2>
+            <p>Discover the best fishing spots, species, and techniques for the North Thompson River.</p>
+            <img src="https://via.placeholder.com/800x400?text=North+Thompson+River+Scenic+View" alt="Scenic view of the North Thompson River">
+        </section>
+        <section id="about">
+            <h2>About the River</h2>
+            <p>The North Thompson River flows through the heart of British Columbia, offering spectacular scenery and abundant fish populations. Originating from the Cariboo Mountains, it travels southward to join the Fraser River near Kamloops.</p>
+            <img src="https://via.placeholder.com/800x400?text=River+Map+and+Details" alt="Map of the North Thompson River">
+        </section>
+        <section id="fish">
+            <h2>Fish Species</h2>
+            <div class="species-grid">
+                <div class="species">
+                    <img src="https://via.placeholder.com/300x200?text=Rainbow+Trout" alt="Rainbow Trout">
+                    <h3>Rainbow Trout</h3>
+                    <p>Abundant throughout the river, known for their fighting spirit and beautiful coloration.</p>
+                </div>
+                <div class="species">
+                    <img src="https://via.placeholder.com/300x200?text=Bull+Trout" alt="Bull Trout">
+                    <h3>Bull Trout</h3>
+                    <p>A threatened species requiring careful catch-and-release practices.</p>
+                </div>
+                <div class="species">
+                    <img src="https://via.placeholder.com/300x200?text=Chinook+Salmon" alt="Chinook Salmon">
+                    <h3>Chinook Salmon</h3>
+                    <p>Large Pacific salmon that run the river during summer months.</p>
+                </div>
+                <div class="species">
+                    <img src="https://via.placeholder.com/300x200?text=Sockeye+Salmon" alt="Sockeye Salmon">
+                    <h3>Sockeye Salmon</h3>
+                    <p>Known for their bright red color during spawning season.</p>
+                </div>
+            </div>
+        </section>
+        <section id="tips">
+            <h2>Fishing Tips</h2>
+            <ul>
+                <li>Best seasons: Late spring through early fall</li>
+                <li>Popular methods: Fly fishing, spin casting, and bait fishing</li>
+                <li>Check local regulations for catch limits and protected areas</li>
+                <li>Consider hiring a local guide for unknown waters</li>
+                <li>Practice catch-and-release to preserve fish populations</li>
+            </ul>
+        </section>
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <img src="https://via.placeholder.com/400x300?text=Fishing+Trip+1" alt="Angler on the river">
+                <img src="https://via.placeholder.com/400x300?text=River+Landscape" alt="Beautiful river landscape">
+                <img src="https://via.placeholder.com/400x300?text=Catch+of+the+Day" alt="Successful catch">
+                <img src="https://via.placeholder.com/400x300?text=Sunset+on+River" alt="Sunset over the North Thompson">
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions or want to share your fishing stories? Reach out!</p>
+            <form>
+                <input type="text" placeholder="Your name" required>
+                <input type="email" placeholder="Your email" required>
+                <textarea placeholder="Your message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 North Thompson River Fishing Guide. All rights reserved.</p>
+    </footer>
+</body>
+</html>
